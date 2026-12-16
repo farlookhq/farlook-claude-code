@@ -1,0 +1,8 @@
+{
+  "name": "farlook-tools",
+  "description": "Farlook web search and source extraction for coding agents.",
+  "owner": { "name": "Farlook" },
+  "plugins": [
+    { "name": "farlook", "source": "./farlook", "description": "Search the web and read source pages from Claude Code." }
+  ]
+}

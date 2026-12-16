@@ -1,0 +1,14 @@
+{
+  "name": "farlook",
+  "version": "1.0.0",
+  "description": "Search the web, read documentation and research questions with sources.",
+  "author": { "name": "Farlook" },
+  "homepage": "https://farlook.dev/plugins/claude-code",
+  "mcpServers": {
+    "farlook": {
+      "type": "http",
+      "url": "https://farlook.dev/v1/mcp",
+      "headers": { "Authorization": "Bearer ${FARLOOK_API_KEY}" }
+    }
+  }
+}
