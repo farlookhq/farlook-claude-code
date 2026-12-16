@@ -5,10 +5,19 @@
 <p align="center">Check documentation and migration guides with <code>/farlook:web</code> and get the original links.</p>
 
 <p align="center">
-  <strong>Claude Code</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-claude-code/issues">Issues</a>
+  <strong>Claude Code 2.1.292+</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-claude-code/issues">Issues</a>
 </p>
 
 ## Install
+
+```bash
+claude plugin install farlook --marketplace farlookhq/farlook-claude-code
+```
+
+Start Claude Code from the same shell. Open `/mcp` to verify the connection.
+The [web skill](farlook/skills/web/SKILL.md) is available as `/farlook:web`.
+
+## Connect your workspace
 
 Create a [workspace key](https://farlook.dev/dashboard/keys) with `usage`, `search` and `extract` access.
 Set it in the environment that launches Claude Code. For a Bash session:
@@ -17,14 +26,6 @@ Set it in the environment that launches Claude Code. For a Bash session:
 read -rsp "Farlook API key: " FARLOOK_API_KEY
 export FARLOOK_API_KEY
 ```
-
-```bash
-claude plugin marketplace add farlookhq/farlook-claude-code
-claude plugin install farlook@farlook-tools
-```
-
-Start Claude Code from the same shell. Open `/mcp` to verify the connection.
-The [web skill](farlook/skills/web/SKILL.md) is available as `/farlook:web`.
 
 > [!TIP]
 > Ask “How many Farlook credits do I have left?” to check your connection without spending credits.
