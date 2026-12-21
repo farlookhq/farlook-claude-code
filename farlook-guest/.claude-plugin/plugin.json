@@ -1,0 +1,10 @@
+{
+  "name": "farlook-guest",
+  "version": "1.1.1",
+  "description": "Try Farlook search and Markdown previews without signing in.",
+  "author": { "name": "Farlook" },
+  "homepage": "https://farlook.dev/mcp",
+  "mcpServers": {
+    "farlook": { "type": "http", "url": "https://farlook.dev/v1/mcp" }
+  }
+}
