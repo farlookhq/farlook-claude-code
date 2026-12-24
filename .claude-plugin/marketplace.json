@@ -4,6 +4,6 @@
   "owner": { "name": "Farlook" },
   "plugins": [
     { "name": "farlook-guest", "source": "./farlook-guest", "description": "Try Farlook search and page previews without an account." },
-    { "name": "farlook", "source": "./farlook", "description": "Search the web and read source pages from Claude Code." }
+    { "name": "farlook", "source": "./farlook", "description": "Search, read and compare archived pages in Claude Code." }
   ]
 }

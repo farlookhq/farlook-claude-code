@@ -1,7 +1,7 @@
 {
   "name": "farlook",
-  "version": "1.1.1",
-  "description": "Search the web, read documentation and research questions with sources.",
+  "version": "1.2.0",
+  "description": "Search the web, read documentation and compare archived pages with Farlook Rewind.",
   "author": { "name": "Farlook" },
   "homepage": "https://farlook.dev/plugins/claude-code",
   "mcpServers": {

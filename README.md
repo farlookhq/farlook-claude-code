@@ -38,6 +38,15 @@ For manual API keys, see [direct MCP](https://farlook.dev/mcp).
 
 Look for `createRoot` from `react-dom/client` and a link to the [React upgrade guide](https://react.dev/blog/2024/04/25/react-19-upgrade-guide).
 
+## Compare two dates
+
+```text
+/farlook:rewind Compare https://www.php.net/ on 2026-12-01 and 2026-12-24. Quote the release link and cite both captures.
+```
+
+The [Rewind skill](farlook/skills/rewind/SKILL.md) requires workspace `extract` access.
+A comparison costs two credits. Dates are cutoffs at 00:00 UTC. Check the actual capture times.
+
 ## Web tools
 
 Workspace sign-in uses `https://farlook.dev/v1/mcp/oauth` over Streamable HTTP.
@@ -48,6 +57,8 @@ Only tools allowed by the granted permissions appear.
 | :--- | :--- | :--- |
 | `search` | Find ranked sources and excerpts | `search` |
 | `extract` | Read one public page as Markdown, HTML or text | `extract` |
+| `rewind` | Read a capture, list dates or compare two archived versions | `extract` |
+| `contents` | Retrieve up to 10 archived URLs with `snapshotAsOf` | `extract` |
 | `batch_extract` | Read a list of known URLs | `extract` |
 | `map` | Discover URLs on a site | `map` |
 | `crawl` | Collect a bounded set of pages | `crawl` |
