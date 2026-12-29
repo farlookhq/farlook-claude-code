@@ -47,6 +47,13 @@ Look for `createRoot` from `react-dom/client` and a link to the [React upgrade g
 The [Rewind skill](farlook/skills/rewind/SKILL.md) requires workspace `extract` access.
 A comparison costs two credits. Dates are cutoffs at 00:00 UTC. Check the actual capture times.
 
+## Farlook Data
+
+Use the workspace [Data skill](farlook/skills/data/SKILL.md) with the matching
+permission selected during sign-in (`social` for Social). Try `/farlook:data List
+my categories and show the inputs and price for twitter.search`. Catalog reads
+are free. Calling a method can spend credits per page. Guest mode has no Data access.
+
 ## Web tools
 
 Workspace sign-in uses `https://farlook.dev/v1/mcp/oauth` over Streamable HTTP.
